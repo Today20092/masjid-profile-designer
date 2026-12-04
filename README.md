@@ -3,12 +3,12 @@
 Create a readable prayer timetable for your masjid's WhatsApp group photo. Enter iqamah times, choose a theme, and download an image designed to fit the circular crop.
 
 <p align="center">
-  <a href="https://Today20092.github.io/masjid-profile-designer/"><img alt="Open the website" src="https://img.shields.io/badge/Open-Website-C4A7E7?style=for-the-badge&amp;logo=github&amp;labelColor=493267"></a>
+  <a href="https://ourjamaah.github.io/masjid-profile-designer/"><img alt="Open the website" src="https://img.shields.io/badge/Open-Website-C4A7E7?style=for-the-badge&amp;logo=github&amp;labelColor=493267"></a>
   <a href="docs/development.md"><img alt="Mobile-first web app" src="https://img.shields.io/badge/Web-Mobile%20first-B5DFE8?style=for-the-badge&amp;labelColor=29626B"></a>
   <a href="docs/usage.md"><img alt="Browser-local calculations and settings" src="https://img.shields.io/badge/Data-Browser%20local-A2FFB0?style=for-the-badge&amp;labelColor=246732"></a>
 </p>
 
-[Open the studio](https://Today20092.github.io/masjid-profile-designer/) · [Usage guide](docs/usage.md) · [Development](docs/development.md) · [Report an issue](https://github.com/Today20092/masjid-profile-designer/issues)
+[Open the studio](https://ourjamaah.github.io/masjid-profile-designer/) · [Usage guide](docs/usage.md) · [Development](docs/development.md) · [Report an issue](https://github.com/ourjamaah/masjid-profile-designer/issues)
 
 ![The studio with a circular prayer timetable preview and editable masjid details](docs/studio.png)
 
