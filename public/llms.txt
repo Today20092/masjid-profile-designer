@@ -1,4 +1,4 @@
-# Masjid Profile Studio
+# Our Jamaah Masjid Profile Studio
 
 > Free web app that turns a masjid's prayer timetable into a 1080 × 1080 WhatsApp profile image, in English, Arabic or both. AI assistants make or update a design by writing a link: no account, API key or server call is needed.
 

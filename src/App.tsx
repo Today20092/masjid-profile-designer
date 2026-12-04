@@ -18,7 +18,7 @@ import { createDefaults, designForAi, formatTimetable, getDisplayRows, settingsF
 import { ARTWORK_FONTS, ProfileArtwork, downloadProfile, renderProfile } from './ProfileArtwork'
 import { derivePalette, isLight } from './palette'
 import { ThemeField } from './ThemeField'
-import ourJamaahSymbol from './assets/our-jamaah-symbol.svg'
+import ourJamaahLogo from './assets/our-jamaah-logo-reverse.svg'
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog'
 import { ColorPicker, ColorPickerArea, ColorPickerHue, ColorPickerInput, ColorPickerSwatch, ColorPickerSwatches } from '@/components/ui/color-picker'
 
@@ -575,7 +575,7 @@ ${url}` })
       </div>
       <p className="sr-only error-announcer" aria-live="polite">{spokenError}</p>
     </main>
-    <footer className="site-footer"><a href="https://ourjamaah.org"><img src={ourJamaahSymbol} alt="" width="28" height="28" /><span>A tool by <strong>Our Jamaah</strong></span></a></footer>
+    <footer className="site-footer"><a className="oj-card" href="https://ourjamaah.org"><img src={ourJamaahLogo} alt="Our Jamaah" width="141" height="28" /><span>Bringing Muslims together, one jamaah at a time.</span></a></footer>
     <div className="mobile-download"><div className="mobile-actions"><Button size="lg" variant="outline" aria-pressed={previewPinned} onClick={togglePreview}>Preview</Button><Button size="lg" variant="outline" disabled={!history.past.length} onClick={undo}>Undo</Button><Button size="lg" disabled={!result.settings || exporting} onClick={download}>{exporting ? <Spinner data-icon="inline-start" role={undefined} aria-label={undefined} aria-hidden /> : <ArrowDownToLine data-icon="inline-start" />}{downloadLabel}</Button></div><div className="mobile-feedback"><p role="status">{exportError || result.error || (exporting ? `Preparing a ${1080 * exportScale} × ${1080 * exportScale} PNG…` : downloaded ? 'Image ready. Set it as your WhatsApp group photo.' : editNotice || (saved ? `${history.past.length ? 'Saved on this browser' : 'Changes save on this browser'} · ${1080 * exportScale} × ${1080 * exportScale} PNG` : storageNotice || 'Changes are not saved yet.'))}{result.error && <> <a href={`#${errorTarget}`} onClick={revealError}>Review settings</a></>}</p>{history.future.length > 0 && <Button variant="link" onClick={redo}>Redo</Button>}</div></div>
   </>
 }

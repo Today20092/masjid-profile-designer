@@ -87,10 +87,12 @@ input[type="time"], .compact-value output { font-variant-numeric: tabular-nums; 
 .privacy-note svg { width: 14px; height: 14px; }
 .studio-shell { max-width: 1140px; margin: auto; padding: 24px 20px 0; }
 /* Bottom padding clears the fixed mobile download bar. */
-.site-footer { max-width: 1140px; margin: 32px auto 0; padding: 20px 20px 110px; border-top: 1px solid var(--border); display: flex; justify-content: center; }
-.site-footer a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--muted-foreground); font-size: 0.875rem; text-decoration: none; }
-.site-footer a:hover strong { text-decoration: underline; }
-.site-footer strong { color: #1f3461; font-weight: 800; }
+.site-footer { max-width: 1140px; margin: 32px auto 0; padding: 0 20px 110px; }
+/* Our Jamaah brand fill, shared with masjids.ourjamaah.org's community box. Kept in forced colours so the cream logo stays visible. */
+.oj-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 18px 20px; border-radius: 14px; background: #143c33; color: #fbfaf9; font-size: 0.875rem; text-decoration: none; forced-color-adjust: none; }
+.oj-card img { display: block; height: 28px; width: auto; }
+.oj-card:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.oj-card:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
 .intro { text-align: center; margin-bottom: 24px; }
 .intro h1 { font-size: clamp(1.875rem, 1.2rem + 2.2vw, 2.75rem); line-height: 1.1; letter-spacing: -.035em; font-weight: 650; margin: 0 0 12px; }
 .intro > p { font-size: 1rem; line-height: 1.6; color: var(--muted-foreground); margin: 0; }

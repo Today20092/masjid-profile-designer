@@ -1,4 +1,4 @@
-# Masjid Profile Studio
+# Our Jamaah Masjid Profile Studio
 
 Create a readable prayer timetable for your masjid's WhatsApp group photo. Enter iqamah times, choose a theme, and download an image designed to fit the circular crop.
 
