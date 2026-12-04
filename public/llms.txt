@@ -2,7 +2,7 @@
 
 > Free web app that turns a masjid's prayer timetable into a 1080 × 1080 WhatsApp profile image, in English, Arabic or both. AI assistants make or update a design by writing a link: no account, API key or server call is needed.
 
-App: https://today20092.github.io/masjid-profile-designer/
+App: https://ourjamaah.github.io/masjid-profile-designer/
 
 ## When a user asks for a prayer-times image
 
@@ -16,7 +16,7 @@ App: https://today20092.github.io/masjid-profile-designer/
 
 ## AI link format
 
-    https://today20092.github.io/masjid-profile-designer/#download&json=<design JSON>
+    https://ourjamaah.github.io/masjid-profile-designer/#download&json=<design JSON>
 
 - Percent-encode the JSON, as JavaScript's encodeURIComponent does, so the link stays clickable in chat. Compact JSON without spaces also works when you cannot encode it.
 - `json=` must be the last part of the link.
@@ -101,4 +101,4 @@ Timetable: Masjid Al-Noor, 27 November 2026, two Jumu‘ah prayers.
 
 AI link:
 
-https://today20092.github.io/masjid-profile-designer/#download&json=%7B%22name%22%3A%22Masjid%20Al-Noor%22%2C%22nameAr%22%3A%22%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%22%2C%22date%22%3A%222026-11-27%22%2C%22prayers%22%3A%7B%22fajr%22%3A%7B%22fixed%22%3A%2206%3A15%22%7D%2C%22dhuhr%22%3A%7B%22fixed%22%3A%2213%3A00%22%7D%2C%22asr%22%3A%7B%22fixed%22%3A%2215%3A45%22%7D%2C%22maghrib%22%3A%7B%22fixed%22%3A%2217%3A40%22%7D%2C%22isha%22%3A%7B%22fixed%22%3A%2219%3A45%22%7D%2C%22jumuah%22%3A%7B%22fixed%22%3A%2213%3A15%22%7D%7D%2C%22customRows%22%3A%5B%7B%22en%22%3A%22Jumu%E2%80%98ah%202%22%2C%22ar%22%3A%22%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%22%2C%22time%22%3A%2214%3A15%22%7D%5D%7D
+https://ourjamaah.github.io/masjid-profile-designer/#download&json=%7B%22name%22%3A%22Masjid%20Al-Noor%22%2C%22nameAr%22%3A%22%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%22%2C%22date%22%3A%222026-11-27%22%2C%22prayers%22%3A%7B%22fajr%22%3A%7B%22fixed%22%3A%2206%3A15%22%7D%2C%22dhuhr%22%3A%7B%22fixed%22%3A%2213%3A00%22%7D%2C%22asr%22%3A%7B%22fixed%22%3A%2215%3A45%22%7D%2C%22maghrib%22%3A%7B%22fixed%22%3A%2217%3A40%22%7D%2C%22isha%22%3A%7B%22fixed%22%3A%2219%3A45%22%7D%2C%22jumuah%22%3A%7B%22fixed%22%3A%2213%3A15%22%7D%7D%2C%22customRows%22%3A%5B%7B%22en%22%3A%22Jumu%E2%80%98ah%202%22%2C%22ar%22%3A%22%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%22%2C%22time%22%3A%2214%3A15%22%7D%5D%7D
